@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⚡ Ali Shan | Python & Full Stack Developer CV | Resume 🚀</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Ali Shan - Professional CV/Resume. Python & Full Stack Developer with expertise in Django, React.js, Node.js, and AI technologies. Download professional CV." />
+    <meta name="keywords" content="Ali Shan CV, Ali Shan Resume, Python Developer CV, Full Stack Developer Resume, Django Developer, React Developer, Node.js" />
+    <meta name="author" content="Ali Shan" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="⚡ Ali Shan | Python & Full Stack Developer CV | Resume 🚀" />
+    <meta property="og:description" content="Professional CV of Ali Shan - Python & Full Stack Developer with expertise in Django, React.js, Node.js, and AI technologies." />
+    <meta property="og:image" content="https://alishankhan-coder.github.io/assets/Ali-shan1.jpg" />
+    <meta property="og:url" content="https://alishankhan-coder.github.io/assets/Ali-Shan-CV.html" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="⚡ Ali Shan | Python & Full Stack Developer CV | Resume 🚀" />
+    <meta name="twitter:description" content="Professional CV of Ali Shan - Python & Full Stack Developer with expertise in Django, React.js, Node.js, and AI technologies." />
+    <meta name="twitter:image" content="https://alishankhan-coder.github.io/assets/Ali-shan1.jpg" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 20px;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(
+          135deg,
+          #667eea 0%,
+          #764ba2 50%,
+          #f093fb 100%
+        );
+        background-attachment: fixed;
+        min-height: 100vh;
+        position: relative;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(
+            circle at 20% 50%,
+            rgba(120, 119, 198, 0.3) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 80% 20%,
+            rgba(255, 119, 198, 0.3) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 40% 80%,
+            rgba(120, 219, 255, 0.3) 0%,
+            transparent 50%
+          );
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      .resume-container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(20px);
+        padding: 0;
+        border-radius: 20px;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15),
+          0 0 0 1px rgba(255, 255, 255, 0.2);
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .header {
+        background: linear-gradient(
+          135deg,
+          #6366f1 0%,
+          #8b5cf6 50%,
+          #ec4899 100%
+        );
+        color: white;
+        padding: 40px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1" fill="white" opacity="0.1"/><circle cx="80" cy="40" r="1" fill="white" opacity="0.1"/><circle cx="40" cy="60" r="1" fill="white" opacity="0.1"/><circle cx="90" cy="80" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        opacity: 0.1;
+      }
+
+      .profile-section {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        margin-bottom: 20px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .profile-image {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border: 5px solid rgba(255, 255, 255, 0.3);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        object-fit: cover;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .profile-image:hover {
+        transform: scale(1.05);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+      }
+
+      .profile-info {
+        text-align: left;
+      }
+
+      .name {
+        font-size: 3em;
+        font-weight: 700;
+        margin: 0;
+        position: relative;
+        z-index: 1;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+      }
+
+      .title {
+        font-size: 1.4em;
+        margin: 10px 0;
+        position: relative;
+        z-index: 1;
+        opacity: 0.9;
+        font-weight: 300;
+      }
+
+      .contact-info {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+        margin-top: 25px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .contact-item {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 10px 15px;
+        border-radius: 25px;
+        font-size: 0.9em;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .contact-item a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .contact-item a:hover {
+        text-decoration: underline;
+      }
+
+      .content {
+        padding: 40px;
+      }
+
+      .section {
+        margin-bottom: 35px;
+      }
+
+      .section-title {
+        font-size: 1.5em;
+        color: #6366f1;
+        border-bottom: 3px solid #6366f1;
+        padding-bottom: 8px;
+        margin-bottom: 20px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .about-text {
+        font-size: 1.1em;
+        line-height: 1.8;
+        color: #555;
+        background: rgba(248, 249, 250, 0.8);
+        backdrop-filter: blur(10px);
+        padding: 30px;
+        border-radius: 15px;
+        border-left: 4px solid #6366f1;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        transition: all 0.3s ease;
+      }
+
+      .experience-item,
+      .education-item,
+      .project-item {
+        margin-bottom: 25px;
+        background: rgba(248, 249, 250, 0.8);
+        backdrop-filter: blur(10px);
+        padding: 25px;
+        border-radius: 15px;
+        border-left: 4px solid #6366f1;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        transition: all 0.3s ease;
+      }
+
+      .experience-item:hover,
+      .education-item:hover,
+      .project-item:hover {
+        transform: translateY(-3px) scale(1.01);
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+        background: rgba(248, 249, 250, 0.95);
+        border-left: 4px solid #8b5cf6;
+      }
+
+      .job-title,
+      .degree,
+      .project-title {
+        font-weight: 700;
+        font-size: 1.2em;
+        color: #333;
+        margin-bottom: 5px;
+      }
+
+      .company,
+      .school {
+        color: #6366f1;
+        font-weight: 600;
+        font-size: 1.1em;
+      }
+
+      .date {
+        color: #666;
+        font-style: italic;
+        font-size: 0.9em;
+        margin-bottom: 10px;
+      }
+
+      .description {
+        margin-top: 10px;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+      }
+
+      .skill-category {
+        background: linear-gradient(
+          135deg,
+          rgba(248, 249, 250, 0.8) 0%,
+          rgba(233, 236, 239, 0.8) 100%
+        );
+        backdrop-filter: blur(10px);
+        padding: 25px;
+        border-radius: 15px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        transition: all 0.3s ease;
+      }
+
+      .skill-category:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        background: linear-gradient(
+          135deg,
+          rgba(248, 249, 250, 0.95) 0%,
+          rgba(233, 236, 239, 0.95) 100%
+        );
+      }
+
+      .skill-category h4 {
+        color: #6366f1;
+        margin: 0 0 15px 0;
+        font-size: 1.2em;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .skill-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .skill-list li {
+        padding: 8px 0;
+        color: #555;
+        position: relative;
+        padding-left: 20px;
+        transition: color 0.2s ease;
+      }
+
+      .skill-list li::before {
+        content: "▶";
+        color: #6366f1;
+        font-size: 0.8em;
+        position: absolute;
+        left: 0;
+        top: 8px;
+      }
+
+      .skill-list li:hover {
+        color: #6366f1;
+      }
+
+      .achievements,
+      .language-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .achievements li,
+      .language-list li {
+        padding: 8px 0;
+        position: relative;
+        padding-left: 25px;
+        color: #555;
+      }
+
+      .achievements li::before {
+        content: "★";
+        color: #6366f1;
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+        top: 8px;
+      }
+
+      .language-list li::before {
+        content: "🌐";
+        position: absolute;
+        left: 0;
+        top: 6px;
+      }
+
+      .project-links {
+        margin-top: 15px;
+      }
+
+      .project-link {
+        display: inline-block;
+        background: #6366f1;
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        text-decoration: none;
+        font-size: 0.9em;
+        margin-right: 10px;
+        margin-top: 5px;
+        transition: background 0.2s ease;
+      }
+
+      .project-link:hover {
+        background: #4f46e5;
+      }
+
+      .tech-stack {
+        margin-top: 10px;
+        font-size: 0.9em;
+        color: #666;
+      }
+
+      .tech-tag {
+        display: inline-block;
+        background: #e5e7eb;
+        color: #374151;
+        padding: 4px 8px;
+        border-radius: 12px;
+        font-size: 0.8em;
+        margin-right: 5px;
+        margin-top: 5px;
+      }
+
+      @media print {
+        body {
+          background: white;
+          padding: 0;
+        }
+        .resume-container {
+          box-shadow: none;
+          border-radius: 0;
+        }
+        .header {
+          background: #6366f1 !important;
+          color: white !important;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .resume-container {
+          margin: 0;
+          border-radius: 0;
+        }
+
+        .header {
+          padding: 30px 20px;
+        }
+
+        .profile-section {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .profile-info {
+          text-align: center;
+        }
+
+        .profile-image {
+          width: 120px;
+          height: 120px;
+        }
+
+        .name {
+          font-size: 2.2em;
+        }
+
+        .content {
+          padding: 25px 20px;
+        }
+
+        .contact-info {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="resume-container">
+      <div class="header">
+        <div class="profile-section">
+          <img src="Ali-shan1.jpg" alt="Ali Shan" class="profile-image" />
+          <div class="profile-info">
+            <h1 class="name">ALI SHAN</h1>
+            <div class="title">Python & Full Stack Developer</div>
+          </div>
+        </div>
+        <div class="contact-info">
+          <div class="contact-item">📧 alishankhanofficial@gmail.com</div>
+          <div class="contact-item">📱 +92 3018826093</div>
+          <div class="contact-item">📍 Mardan, KP, Pakistan</div>
+          <div class="contact-item">
+            💼
+            <a
+              href="https://www.linkedin.com/in/ali-shan-b7308027a"
+              target="_blank"
+              >LinkedIn Profile</a
+            >
+          </div>
+          <div class="contact-item">
+            🌐
+            <a href="https://github.com/alishankhan-coder" target="_blank"
+              >GitHub Portfolio</a
+            >
+          </div>
+          <div class="contact-item">💬 WhatsApp: +923018826093</div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="section">
+          <h2 class="section-title">About Me</h2>
+          <div class="about-text">
+            I'm a passionate Python developer with a growing full-stack skill
+            set. Experienced in Django and React.js. Currently interning at ECW
+            Track Pvt Ltd, also exploring backend development using Node.js. I
+            focus on building clean, user-friendly web applications and love
+            solving real-world problems with modern technologies.
+          </div>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-category">
+              <h4>Programming Languages</h4>
+              <ul class="skill-list">
+                <li>Python (Advanced)</li>
+                <li>JavaScript (ES6+)</li>
+                <li>C & C++</li>
+                <li>Java</li>
+                <li>HTML5 & CSS3</li>
+              </ul>
+            </div>
+            <div class="skill-category">
+              <h4>Frameworks & Libraries</h4>
+              <ul class="skill-list">
+                <li>Django & Django ORM</li>
+                <li>React.js</li>
+                <li>Node.js & Express.js</li>
+                <li>Bootstrap</li>
+                <li>Redux & Zustand</li>
+                <li>Context API</li>
+              </ul>
+            </div>
+            <div class="skill-category">
+              <h4>Databases & Tools</h4>
+              <ul class="skill-list">
+                <li>MongoDB</li>
+                <li>MS SQL Server</li>
+                <li>Django ORM</li>
+                <li>Git & GitHub</li>
+                <li>RESTful APIs</li>
+                <li>Linux</li>
+              </ul>
+            </div>
+            <div class="skill-category">
+              <h4>AI & Other Technologies</h4>
+              <ul class="skill-list">
+                <li>Natural Language Processing</li>
+                <li>spaCy</li>
+                <li>Speech Recognition</li>
+                <li>Text-to-Speech</li>
+                <li>Microsoft Office</li>
+                <li>Tkinter (GUI)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">Professional Experience</h2>
+
+          <div class="experience-item">
+            <div class="job-title">Web Developer Intern</div>
+            <div class="company">ECW Track Pvt Ltd</div>
+            <div class="date">April 28, 2025 - Present</div>
+            <div class="description">
+              <ul class="achievements">
+                <li>
+                  Built responsive interfaces using React.js and Bootstrap for
+                  enhanced user experience
+                </li>
+                <li>
+                  Worked with modern state management solutions including Redux,
+                  Zustand, and Context API
+                </li>
+                <li>
+                  Collaborated effectively with backend teams using Node.js,
+                  Express.js, and MongoDB
+                </li>
+                <li>
+                  Successfully integrated RESTful APIs to create seamless
+                  frontend-backend communication
+                </li>
+                <li>
+                  Contributed to full-stack development projects using modern
+                  web technologies
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="experience-item">
+            <div class="job-title">Python Developer</div>
+            <div class="company">Self Employed (Freelancer)</div>
+            <div class="date">July 15, 2023 - April 15, 2024</div>
+            <div class="description">
+              <ul class="achievements">
+                <li>
+                  Specialized in backend development using Python & Django
+                  framework
+                </li>
+                <li>
+                  Designed and implemented RESTful APIs for various client
+                  projects
+                </li>
+                <li>
+                  Created responsive and interactive user interfaces with HTML,
+                  CSS, and JavaScript
+                </li>
+                <li>
+                  Utilized Django ORM for efficient database operations and data
+                  management
+                </li>
+                <li>
+                  Automated repetitive tasks and processes using Python scripts
+                </li>
+                <li>
+                  Maintained code quality and version control using Git & GitHub
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">Featured Projects</h2>
+
+          <div class="project-item">
+            <div class="project-title">Chat Assistant Offline (AI Chatbot)</div>
+            <div class="description">
+              Advanced AI chatbot with natural language processing capabilities,
+              voice recognition, and text-to-speech functionality. Built for
+              offline use with sophisticated conversational AI features.
+              <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Tkinter</span>
+                <span class="tech-tag">spaCy</span>
+                <span class="tech-tag">SpeechRecognition</span>
+                <span class="tech-tag">NLP</span>
+                <span class="tech-tag">Voice Recognition</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/alishankhan-coder/-Chat-Assistant-Offline---Complete-Project.git"
+                  target="_blank"
+                  class="project-link"
+                  >View on GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-title">Recipe Management System</div>
+            <div class="description">
+              Full-stack Django web application featuring user authentication,
+              CRUD operations, image upload functionality, and flash messaging
+              system for enhanced user experience.
+              <div class="tech-stack">
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">User Authentication</span>
+                <span class="tech-tag">CRUD Operations</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/alishankhan-coder/Recipe-Management-System"
+                  target="_blank"
+                  class="project-link"
+                  >View on GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-title">Additional Projects</div>
+            <div class="description">
+              Explore my complete portfolio of web development, Python
+              automation, and AI projects demonstrating various technologies and
+              problem-solving approaches.
+              <div class="project-links">
+                <a
+                  href="https://github.com/alishankhan-coder"
+                  target="_blank"
+                  class="project-link"
+                  >View All Projects</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">Education</h2>
+
+          <div class="education-item">
+            <div class="degree">Bachelor of Computer Science</div>
+            <div class="school">Abdul Wali Khan University Mardan</div>
+            <div class="date">September 1, 2019 - February 28, 2024</div>
+            <div class="description">
+              <p>
+                Comprehensive computer science education covering software
+                engineering principles, data structures, algorithms, database
+                systems, and modern programming paradigms. Gained strong
+                foundation in both theoretical concepts and practical
+                implementation.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://awkum.edu.pk"
+                  target="_blank"
+                  class="project-link"
+                  >University Website</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="education-item">
+            <div class="degree">Higher Secondary Certificate</div>
+            <div class="school">Govt. Degree College Takht Bhai</div>
+            <div class="date">September 1, 2017 - April 15, 2019</div>
+            <div class="description">
+              <p>
+                Pre-university education with focus on science and mathematics,
+                providing strong analytical and problem-solving foundation for
+                computer science studies.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">Languages</h2>
+          <ul class="language-list">
+            <li><strong>Pashto</strong> - Native Speaker</li>
+            <li>
+              <strong>Urdu</strong> - C2 Level (Listening, Reading, Speaking,
+              Writing)
+            </li>
+            <li>
+              <strong>English</strong> - B2 Listening/Speaking, C1
+              Reading/Writing
+            </li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">Volunteering & Community Impact</h2>
+          <ul class="achievements">
+            <li>
+              <strong>Education Awareness Volunteer</strong> - Taught Python
+              programming basics and essential digital skills to underprivileged
+              students in Mardan community
+            </li>
+            <li>
+              <strong>Career Guidance Volunteer</strong> - Mentored peers by
+              providing valuable resources, scholarship information, and
+              university application guidance
+            </li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">Interests & Hobbies</h2>
+          <ul class="achievements">
+            <li>
+              <strong>Leadership</strong> - Passionate about leading teams and
+              mentoring fellow developers
+            </li>
+            <li>
+              <strong>Artificial Intelligence</strong> - Continuously exploring
+              AI/ML technologies and their practical applications
+            </li>
+            <li>
+              <strong>Football</strong> - Active sports enthusiast, promoting
+              teamwork and physical wellness
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
